@@ -30,11 +30,7 @@ Since this is a custom tool, you can install it via Chrome's Developer Mode:
 
 ## 🌐 Supported Domains
 
-The extension is configured to run on a vast list of mirrors, including but not limited to:
-- `bato.to`, `bato.ac`, `bato.sh`, `bato.to`, `bato.si`
-- `mangatoto.com`, `mangatoto.org`, `mangatoto.net`
-- `readtoto.com`, `batocomic.org`
-- Various `.to` mirrors (ato, dto, fto, hto, jto, lto, etc.)
+All batoto mirrors should work on this. I'm not listing them here, find on your own.
 
 ## 📄 License
 
